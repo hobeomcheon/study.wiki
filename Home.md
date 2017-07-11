@@ -10,7 +10,7 @@ BufferedReader in = new BufferedReader(new InputStreamReader(System.in));
 * BufferedReader : 인자로 취한 Reader스트림에 버퍼링 기능을 추가한 입력 스트림 클래스.<br/>
                    버퍼를 둠으로서, 파일, 네트워크와 같은 물리적인 장치에서 데이터를 사용자가 요청 할 때마다 매번 읽어오는 것보단 
                    일정량 사이즈로 한번에 읽어온 후 버퍼에 보관 그리고 사용자가 요구 시 버퍼에서 읽어옴.
-                   (속도를 향상시키고, 시간의 부하를 줄일 수 있다.)
+                   (속도를 향상 시키고, 시간의 부하를 줄일 수 있다.)
 <br/>
 <br/>
 <hr/>
